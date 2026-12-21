@@ -10,3 +10,10 @@ xcode	Xcode 16.4
 [15:33:14] local web server
 [15:33:17] save real Apple web archives (for the Mac -> Windows direction)
 [15:33:52] WebKit: show the app's web archives
+[15:34:50] checkpoint: WebKit and real archives
+[15:34:50] Safari: warm up
+[15:35:07] Safari: open each web archive like a double-click
+[15:36:29] Safari: copies marked as downloaded from the Internet
+work/mac-check/run.sh: line 19:  5040 Alarm clock: 14         perl -e '$s = shift @ARGV; alarm $s; exec @ARGV or die "cannot run $ARGV[0]: $!\n"' "$s" "$@"
+[15:37:13] .webloc made by the app
+work/mac-check/run.sh: line 19:  5623 Alarm clock: 14         perl -e '$s = shift @ARGV; alarm $s; exec @ARGV or die "cannot run $ARGV[0]: $!\n"' "$s" "$@"
