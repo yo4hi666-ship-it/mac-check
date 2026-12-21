@@ -1,0 +1,77 @@
+name: mac-check
+
+on:
+  push:
+    paths-ignore:
+      - 'results/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mac-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-26]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - name: Get the files
+        env:
+          TOKEN: ${{ github.token }}
+        run: git clone "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+
+      - name: Run the Mac check
+        run: |
+          cd repo
+          rm -rf work out
+          mkdir work
+          ZIP="$(ls -1 *.zip 2>/dev/null | head -1)"
+          if [ -n "$ZIP" ]; then
+            ditto -x -k "$ZIP" work
+            KIT="$(dirname "$(find work -name run.sh | head -1)")"
+          elif [ -f mac-check/run.sh ]; then
+            KIT=mac-check
+          elif [ -f run.sh ]; then
+            KIT=.
+          else
+            echo "mac-check.zip was not found in the repository"
+            exit 1
+          fi
+          bash "$KIT/run.sh" "${{ matrix.os }}" "$PWD/out"
+
+      - name: Save the results in the repository
+        if: always()
+        env:
+          OS_LABEL: ${{ matrix.os }}
+        run: |
+          cd repo
+          [ -d out ] || exit 0
+          git config user.name "mac-check"
+          git config user.email "mac-check@users.noreply.github.com"
+          rm -rf "results/${OS_LABEL}"
+          mkdir -p results
+          cp -R out "results/${OS_LABEL}"
+          git add results
+          git commit -q -m "Mac check results (${OS_LABEL})" || exit 0
+          for i in 1 2 3 4 5 6; do
+            if git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Keep a backup copy
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.os }}
+          path: repo/out
