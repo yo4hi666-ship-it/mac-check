@@ -1,55 +1,17 @@
-[15:32:58] start macos-15
+[16:12:10] start macos-15
 label	macos-15
 macOS	15.8.3 (24H241)
 Safari	27.2
 arch	arm64
 xcode	Xcode 16.4
-[15:32:59] plutil / textutil
-[15:33:01] build the WebKit helper (Swift)
-[15:33:14] build ok
-[15:33:14] local web server
-[15:33:17] save real Apple web archives (for the Mac -> Windows direction)
-[15:33:52] WebKit: show the app's web archives
-[15:34:50] checkpoint: WebKit and real archives
-[15:34:50] Safari: warm up
-[15:35:07] Safari: open each web archive like a double-click
-[15:36:29] Safari: copies marked as downloaded from the Internet
-work/mac-check/run.sh: line 19:  5040 Alarm clock: 14         perl -e '$s = shift @ARGV; alarm $s; exec @ARGV or die "cannot run $ARGV[0]: $!\n"' "$s" "$@"
-[15:37:13] .webloc made by the app
-work/mac-check/run.sh: line 19:  5623 Alarm clock: 14         perl -e '$s = shift @ARGV; alarm $s; exec @ARGV or die "cannot run $ARGV[0]: $!\n"' "$s" "$@"
-[15:38:20] checkpoint: Safari
-[15:38:20] Safari WebDriver
-[15:38:56] Quick Look thumbnails
-2026-12-21 15:38:56.771 qlmanage[8815:33063] *** WebKit discarded an uncaught exception in the webView:resource:willSendRequest:redirectResponse:fromDataSource: delegate: <NSInvalidArgumentException> +[QLWebArchiveParts isSafeRequest:]: unrecognized selector sent to class 0x10124bd08
-Testing Quick Look thumbnails with files:
-	/Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/おうちコーヒーのガイド.webarchive
-* /Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/おうちコーヒーのガイド.webarchive produced one thumbnail
-Done producing thumbnails
-2026-12-21 15:38:57.016 qlmanage[8820:33108] *** WebKit discarded an uncaught exception in the webView:resource:willSendRequest:redirectResponse:fromDataSource: delegate: <NSInvalidArgumentException> +[QLWebArchiveParts isSafeRequest:]: unrecognized selector sent to class 0x10515fd08
-Testing Quick Look thumbnails with files:
-	/Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/週末の持ち物リスト.webarchive
-* /Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/週末の持ち物リスト.webarchive produced one thumbnail
-Done producing thumbnails
-2026-12-21 15:38:57.236 qlmanage[8824:33147] *** WebKit discarded an uncaught exception in the webView:resource:willSendRequest:redirectResponse:fromDataSource: delegate: <NSInvalidArgumentException> +[QLWebArchiveParts isSafeRequest:]: unrecognized selector sent to class 0x102983d08
-Testing Quick Look thumbnails with files:
-	/Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/better-coffee-at-home.webarchive
-* /Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/better-coffee-at-home.webarchive produced one thumbnail
-Done producing thumbnails
-2026-12-21 15:38:57.519 qlmanage[8827:33178] *** WebKit discarded an uncaught exception in the webView:resource:willSendRequest:redirectResponse:fromDataSource: delegate: <NSInvalidArgumentException> +[QLWebArchiveParts isSafeRequest:]: unrecognized selector sent to class 0x100e87d08
-Testing Quick Look thumbnails with files:
-	/Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/features.webarchive
-* /Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/features.webarchive produced one thumbnail
-Done producing thumbnails
-2026-12-21 15:38:57.773 qlmanage[8830:33209] *** WebKit discarded an uncaught exception in the webView:resource:willSendRequest:redirectResponse:fromDataSource: delegate: <NSInvalidArgumentException> +[QLWebArchiveParts isSafeRequest:]: unrecognized selector sent to class 0x104fb7d08
-Testing Quick Look thumbnails with files:
-	/Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/sjis-page.webarchive
-* /Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/sjis-page.webarchive produced one thumbnail
-Done producing thumbnails
-2026-12-21 15:38:58.006 qlmanage[8835:33246] *** WebKit discarded an uncaught exception in the webView:resource:willSendRequest:redirectResponse:fromDataSource: delegate: <NSInvalidArgumentException> +[QLWebArchiveParts isSafeRequest:]: unrecognized selector sent to class 0x102943d08
-Testing Quick Look thumbnails with files:
-	/Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/weekend-packing-list.webarchive
-* /Users/runner/work/mac-check/mac-check/repo/work/mac-check/to_mac/weekend-packing-list.webarchive produced one thumbnail
-Done producing thumbnails
-[15:38:58] shrink pictures
-[15:39:03] summary
-[15:39:03] done
+w01	おうちコーヒーのガイド.html
+w02	おうちコーヒーのガイド.webarchive
+w03	better-coffee-at-home.html
+w04	better-coffee-at-home.webarchive
+w05	safari-made.webarchive
+[16:12:11] plutil / textutil
+[16:12:15] build the WebKit helper (Swift)
+[16:12:28] build ok
+[16:12:28] local web server
+[16:12:30] save real Apple web archives (for the Mac -> Windows direction)
+[16:12:52] WebKit: show each file
