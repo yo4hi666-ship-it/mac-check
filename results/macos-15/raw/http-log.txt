@@ -1,0 +1,128 @@
+Serving HTTP on 127.0.0.1 port 8765 (http://127.0.0.1:8765/) ...
+127.0.0.1 - - [21/Dec/2026 16:12:32] "GET /test/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:32] "GET /test/css/main.css HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:32] "GET /test/img/logo.png HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:32] "GET /test/img/anim.gif HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:32] "GET /test/css/extra.css HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:33] "GET /test/img/icon.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:33] "GET /test/img/photo.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:33] "GET /test/img/photo@2x.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:33] "GET /test/img/bg.png HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:33] "GET /test/img/td.png HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:33] "GET /test/css/deco.ttf HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:33] "GET /test/sub/frame.html HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:33] "GET /test/sub/frame.css HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:33] "GET /test/img/frame.png HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49179)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 1143, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory,
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+                             extra_response_headers=args.header)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 754, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - - [21/Dec/2026 16:12:39] "GET /test/sjis.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49181)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 1143, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory,
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+                             extra_response_headers=args.header)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 754, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - - [21/Dec/2026 16:12:43] "GET /blog/coffee-guide/ HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:43] "GET /blog/coffee-guide/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:43] "GET /blog/coffee-guide/img/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:43] "GET /blog/coffee-guide/img/hero.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:43] "GET /blog/coffee-guide/img/grinder.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:43] "GET /blog/coffee-guide/img/kettle.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:43] "GET /blog/coffee-guide/img/scale.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:43] "GET /blog/coffee-guide/img/beans.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:43] "GET /blog/coffee-guide/print.css HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49191)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 1143, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory,
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+                             extra_response_headers=args.header)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 754, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - - [21/Dec/2026 16:12:48] "GET /ja/blog/coffee-guide/ HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:48] "GET /ja/blog/coffee-guide/img/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:48] "GET /ja/blog/coffee-guide/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:48] "GET /ja/blog/coffee-guide/img/hero.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:48] "GET /ja/blog/coffee-guide/img/grinder.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:48] "GET /ja/blog/coffee-guide/print.css HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:48] "GET /ja/blog/coffee-guide/img/kettle.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:48] "GET /ja/blog/coffee-guide/img/scale.svg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:12:48] "GET /ja/blog/coffee-guide/img/beans.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:17:18] "GET /webloc-ok.html?from=engine HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 16:17:19] code 404, message File not found
+127.0.0.1 - - [21/Dec/2026 16:17:19] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [21/Dec/2026 16:17:34] "GET /webloc-ok.html?from=engine HTTP/1.1" 304 -

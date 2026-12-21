@@ -15,3 +15,11 @@ w05	safari-made.webarchive
 [16:12:28] local web server
 [16:12:30] save real Apple web archives (for the Mac -> Windows direction)
 [16:12:52] WebKit: show each file
+[16:13:39] checkpoint: WebKit and real archives
+[16:13:39] Safari: warm up
+[16:14:04] Safari: open each file like a double-click
+[16:15:17] Safari: the same files marked as downloaded from the Internet
+The application cannot be opened for an unexpected reason, error=Error Domain=NSOSStatusErrorDomain Code=-10822 "kLSServerCommunicationErr: The server process (registration and recent items) is not available" UserInfo={_LSLine=606, _LSFunction=-[_LSRemoteOpenCall invokeWithError:]}
+The application cannot be opened for an unexpected reason, error=Error Domain=NSOSStatusErrorDomain Code=-10822 "kLSServerCommunicationErr: The server process (registration and recent items) is not available" UserInfo={_LSLine=606, _LSFunction=-[_LSRemoteOpenCall invokeWithError:]}
+[16:17:10] .webloc made by the app
+The application cannot be opened for an unexpected reason, error=Error Domain=NSOSStatusErrorDomain Code=-10822 "kLSServerCommunicationErr: The server process (registration and recent items) is not available" UserInfo={_LSLine=606, _LSFunction=-[_LSRemoteOpenCall invokeWithError:]}
