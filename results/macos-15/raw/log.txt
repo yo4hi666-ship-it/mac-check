@@ -23,3 +23,7 @@ The application cannot be opened for an unexpected reason, error=Error Domain=NS
 The application cannot be opened for an unexpected reason, error=Error Domain=NSOSStatusErrorDomain Code=-10822 "kLSServerCommunicationErr: The server process (registration and recent items) is not available" UserInfo={_LSLine=606, _LSFunction=-[_LSRemoteOpenCall invokeWithError:]}
 [16:17:10] .webloc made by the app
 The application cannot be opened for an unexpected reason, error=Error Domain=NSOSStatusErrorDomain Code=-10822 "kLSServerCommunicationErr: The server process (registration and recent items) is not available" UserInfo={_LSLine=606, _LSFunction=-[_LSRemoteOpenCall invokeWithError:]}
+[16:17:56] checkpoint: Safari
+[16:17:56] shrink pictures
+[16:18:00] summary
+[16:18:01] done
