@@ -1,0 +1,1 @@
+work/mac-check/run.sh: line 16:  3320 Alarm clock: 14         perl -e '$s = shift @ARGV; alarm $s; exec @ARGV or die "cannot run $ARGV[0]: $!\n"' "$s" "$@"

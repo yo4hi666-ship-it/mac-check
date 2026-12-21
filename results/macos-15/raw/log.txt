@@ -1,0 +1,15 @@
+[14:32:14] start macos-15
+label	macos-15
+macOS	15.8.3 (24H241)
+Safari	27.2
+arch	arm64
+screen	
+xcode	Xcode 16.4
+[14:32:15] plutil / textutil
+[14:32:17] build the WebKit helper (Swift)
+[14:32:34] build ok
+[14:32:34] local web server
+[14:32:36] WebKit: show the app's web archives
+[14:33:40] Safari: first launch
+[14:34:25] Safari: open each web archive like a double-click
+[14:40:27] Safari: the same files marked as downloaded from the internet
